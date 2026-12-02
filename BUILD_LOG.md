@@ -5,8 +5,7 @@ Design decisions and problems, in the order they happened (2026-12-01). Written 
 
 **Roles.** I (the project owner) set the goal: measure, with real numbers, how fast a small
 "remix" image service can be on a hosted fast diffusion model, and what parallelism and caching
-change. I chose the model provider and reviewed the design choices below, which were proposed by
-Claude Code. The code, tests and benchmark script were written with Claude Code. Every number in
+change. I chose the model provider and reviewed the design choices below. The code, tests and benchmark script were written with Claude Code. Every number in
 `README.md` and `results/` comes from the benchmark script's own timers on a real run.
 
 ---
